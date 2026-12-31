@@ -4,5 +4,6 @@ __pycache__/
 .venv/
 venv/
 db.sqlite3
+staticfiles/
 .DS_Store
 Thumbs.db
