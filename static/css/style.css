@@ -1,0 +1,186 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#263b2b;background:#fffdf6;font-family:"DM Sans","Catamaran",sans-serif}a{color:inherit;text-decoration:none}.site-header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fffdf6;position:sticky;top:0;z-index:10;border-bottom:1px solid #eae8dc}.brand{display:flex;align-items:center;gap:10px;color:#24452e}.brand-mark{font-size:29px}.brand strong{display:block;font-family:"Catamaran",sans-serif;font-size:21px;line-height:1.05}.brand small{display:block;font-family:"Catamaran",sans-serif;font-size:13px;letter-spacing:1px}.site-header nav{display:flex;gap:34px;font-family:"Catamaran",sans-serif;font-weight:700;font-size:15px}.site-header nav a:hover,.text-link:hover{color:#b47a37}.header-order{background:#294b32;color:white;padding:13px 19px;border-radius:3px;font-size:13px;font-weight:700}.header-order span{margin-left:12px}.menu-toggle{display:none;background:none;border:0;font-size:25px;color:#294b32}.hero{min-height:650px;position:relative;display:flex;align-items:center;background:#25462f url("https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=2000&q=85") center/cover no-repeat;color:#fff}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,42,27,.92) 0%,rgba(20,47,30,.76) 48%,rgba(20,47,30,.18) 100%)}.hero-content{position:relative;z-index:1;margin-left:10%;max-width:620px;padding:85px 0}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:700;color:#e4c58a;margin:0 0 20px;text-transform:uppercase}.eyebrow span{display:inline-block;width:28px;height:1px;background:#d4ad69;vertical-align:middle;margin-right:10px}.hero h1,.order-copy h2{font-family:"Catamaran",sans-serif;font-size:clamp(48px,6vw,76px);line-height:1.1;margin:0;font-weight:800;letter-spacing:-1px}.hero h1 em,.intro h2 em,.section-heading h2 em,.order-copy h2 em{color:#dfbd7c;font-style:normal}.hero-copy{font-family:"Catamaran",sans-serif;font-size:18px;line-height:1.8;color:#e8e9df;max-width:500px;margin:22px 0 30px}.hero-actions{display:flex;align-items:center;gap:28px}.btn{border:0;display:inline-flex;justify-content:center;align-items:center;gap:24px;padding:16px 22px;font-family:"Catamaran",sans-serif;font-size:15px;font-weight:700;cursor:pointer}.btn-primary{background:#d4ad69;color:#243d2b}.btn-primary:hover{background:#e6c78d}.text-link{font-size:13px;font-weight:700;color:#fff}.hero-note{position:absolute;right:10%;bottom:19%;width:112px;height:112px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;transform:rotate(9deg)}.hero-note span{font-size:25px;font-weight:700;color:#e4c58a}.hero-note small{text-align:center;font-family:"Catamaran";font-size:12px}.hero-bottom{position:absolute;bottom:0;left:0;right:0;padding:18px 7%;border-top:1px solid rgba(255,255,255,.25);display:flex;justify-content:space-between;font-size:10px;letter-spacing:2px;color:#e9e8dc}.section-wrap{width:min(1100px,86%);margin:auto}.intro{display:grid;grid-template-columns: .9fr 1.1fr;gap:9%;align-items:center;padding-top:110px;padding-bottom:110px}.intro-art{height:390px;position:relative;background:linear-gradient(145deg,#d8dfbf,#a9bd83);overflow:hidden;display:grid;place-items:center}.intro-art:before,.intro-art:after{content:"";position:absolute;width:190px;height:470px;border:17px solid rgba(37,78,43,.8);border-radius:50%;transform:rotate(35deg);left:20%;top:-10%}.intro-art:after{left:48%;transform:rotate(-30deg);border-color:rgba(67,105,54,.65)}.sun{position:absolute;width:150px;height:150px;border-radius:50%;background:#e8c77f;right:12%;top:12%;opacity:.9}.leaf{position:absolute;z-index:1;color:#fff;font-size:110px;left:35%;top:34%}.art-label{position:absolute;z-index:2;bottom:20px;left:22px;color:#fff;font-size:12px;letter-spacing:4px;font-weight:700}.dark{color:#8b6a39}.intro h2,.section-heading h2{font-family:"Catamaran";font-size:43px;line-height:1.2;margin:0 0 20px;color:#294b32}.intro h2 em,.section-heading h2 em{color:#a47a3f}.intro-copy>p:not(.eyebrow){font-family:"Catamaran";font-size:17px;line-height:1.9;color:#687166}.values{display:flex;gap:25px;margin-top:32px;border-top:1px solid #e5e2d5;padding-top:23px}.values div{display:flex;flex-direction:column;gap:7px}.values b{font-size:12px;color:#b58a4d}.values span{font-family:"Catamaran";font-weight:700;font-size:14px}.product-section{background:#f3f1e5;padding:85px 0 100px}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px}.section-heading h2{margin:0}.section-heading>p{max-width:320px;color:#73776b;font-family:"Catamaran";line-height:1.7}.product-card{display:grid;grid-template-columns:1.1fr .9fr;background:#fffdf6;max-width:850px;margin:auto;box-shadow:0 14px 45px rgba(41,65,43,.08)}.product-photo{min-height:330px;background:#718b4d url("https://images.unsplash.com/photo-1599909533730-f9d5b4d3a2c0?auto=format&fit=crop&w=1100&q=85") center/cover no-repeat;position:relative}.fresh-tag{position:absolute;top:20px;left:20px;background:#d5b373;color:#2c432d;padding:9px 13px;font-size:10px;letter-spacing:1.5px;font-weight:700}.product-info{padding:45px;align-self:center}.product-kicker{font-size:10px;letter-spacing:2px;color:#a17b42;font-weight:700}.product-info h3{font-family:"Catamaran";font-size:32px;margin:12px 0;color:#294b32}.product-info p{font-family:"Catamaran";font-size:16px;line-height:1.8;color:#73776b}.product-link{display:inline-block;margin-top:20px;padding-bottom:8px;border-bottom:1px solid #b48b4e;color:#315239;font-family:"Catamaran";font-weight:700}.product-link span{margin-left:15px}.order-section{background:#294b32;color:#fff;padding:100px 0}.order-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;align-items:start}.order-copy h2{font-size:52px}.order-copy>p:not(.eyebrow){font-family:"Catamaran";font-size:17px;line-height:1.9;color:#d5dfd2;max-width:360px}.order-promise{margin-top:35px;color:#e4c58a;font-family:"Catamaran";font-weight:700}.order-form{background:#fffdf6;color:#294b32;padding:38px 42px;box-shadow:0 18px 50px rgba(0,0,0,.12)}.order-form h3{font-family:"Catamaran";font-size:25px;margin:0 0 25px}.order-form label{display:block;font-family:"Catamaran";font-weight:700;font-size:14px;margin-bottom:17px}.order-form input,.order-form textarea{width:100%;margin-top:7px;padding:13px 14px;border:1px solid #deded2;background:#fff;color:#263b2b;font:14px "DM Sans","Catamaran",sans-serif;outline:none}.order-form input:focus,.order-form textarea:focus{border-color:#9b8657}.order-form textarea{resize:vertical}.quantity-control{display:flex;align-items:center;margin-top:7px}.quantity-control button{width:46px;height:45px;border:1px solid #deded2;background:#f2f1e7;font-size:22px;color:#294b32;cursor:pointer}.quantity-control input{margin:0;height:45px;text-align:center;border-left:0;border-right:0;appearance:textfield}.quantity-control input::-webkit-inner-spin-button{display:none}.submit-btn{width:100%;margin-top:5px}.form-hint{display:block;color:#83877c;font-size:11px;line-height:1.5;margin-top:12px}.form-message{color:#315239;font-size:13px}footer{padding:35px 7%;display:flex;align-items:center;justify-content:space-between;background:#f3f1e5}footer p{font-family:"Catamaran";color:#73776b}.copyright{font-size:11px;color:#7b8076}.footer-brand .brand-mark{font-size:24px}@media(max-width:760px){.site-header{height:70px;padding:0 5%}.menu-toggle{display:block;margin-left:auto;margin-right:15px}.site-header nav{display:none;position:absolute;top:70px;left:0;right:0;background:#fffdf6;padding:20px 7%;flex-direction:column;gap:18px;border-top:1px solid #eee}.site-header nav.open{display:flex}.header-order{font-size:11px;padding:11px}.hero{min-height:620px;background-position:58% center}.hero-content{margin:0 7%;padding:70px 0}.hero h1{font-size:52px}.hero-copy{font-size:16px}.hero-note{right:7%;bottom:10%;width:88px;height:88px}.hero-bottom{padding:14px 6%;font-size:8px}.intro{grid-template-columns:1fr;gap:35px;padding-top:70px;padding-bottom:70px}.intro-art{height:280px}.intro h2,.section-heading h2{font-size:36px}.values{gap:15px}.values span{font-size:12px}.product-section{padding:65px 0}.section-heading{display:block}.section-heading>p{margin-top:12px}.product-card{grid-template-columns:1fr}.product-photo{min-height:250px}.product-info{padding:30px}.order-section{padding:70px 0}.order-grid{grid-template-columns:1fr;gap:35px}.order-copy h2{font-size:44px}.order-form{padding:28px 22px}footer{flex-wrap:wrap;gap:12px}footer p{order:3;width:100%;margin:0}.copyright{font-size:9px}}
+/* Sugarcane hero image and Instagram follow section */
+.hero{background-image:url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=85");}
+.instagram-section{background:#f3f1e5;padding:55px 0 65px}.instagram-inner{width:min(1100px,86%);margin:auto;padding:30px 38px;background:#fff8e8;border:1px solid #e6ddc5;display:flex;align-items:center;gap:25px;box-shadow:0 12px 35px rgba(41,65,43,.06)}.instagram-icon{width:68px;height:68px;flex:0 0 68px;border-radius:19px;background:linear-gradient(135deg,#7847b8,#df426c,#f2a33a);display:grid;place-items:center;color:white;font-size:52px;font-weight:400;line-height:1}.instagram-copy{flex:1}.instagram-copy .eyebrow{margin-bottom:5px}.instagram-copy h2{font-family:"Catamaran";font-size:30px;margin:0;color:#294b32}.instagram-copy h2 em{font-style:normal;color:#a47a3f}.instagram-copy p:last-child{font-family:"Catamaran";color:#73776b;margin:5px 0 0;line-height:1.6}.instagram-button{background:#294b32;color:#fff;padding:15px 21px;font-weight:700;font-size:13px;white-space:nowrap}.instagram-button span{margin-left:13px}.footer-instagram{font-size:12px;font-weight:700;color:#315239} @media(max-width:760px){.instagram-inner{width:90%;padding:24px;flex-wrap:wrap;gap:16px}.instagram-icon{width:55px;height:55px;flex-basis:55px;font-size:42px}.instagram-copy{flex-basis:calc(100% - 75px)}.instagram-copy h2{font-size:25px}.instagram-button{margin-left:71px}footer .footer-instagram{order:4}}
+
+/* Gentle attention animation for Order buttons */
+@keyframes orderButtonBlink {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(212,173,105,0.0); transform: translateY(0); }
+  50% { box-shadow: 0 0 0 7px rgba(212,173,105,0.22); transform: translateY(-2px); }
+}
+.btn-primary,
+.header-order {
+  animation: orderButtonBlink 1.6s ease-in-out infinite;
+}
+.btn-primary:hover,
+.header-order:hover {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary, .header-order { animation: none; }
+}
+
+/* Naachi Groups logo and Pongal fresh-pick update */
+.brand-logo{width:54px;height:54px;object-fit:cover;border-radius:50%;border:2px solid #d4ad69;background:#10213c}
+.footer-brand .brand-logo{width:46px;height:46px}
+.product-photo.pongal-photo{background:#718b4d url("../images/sugarcane-pongal.png") center/cover no-repeat}
+.footer-phone{font-size:12px;font-weight:700;color:#315239;white-space:nowrap}
+@media(max-width:760px){.brand-logo{width:45px;height:45px}.footer-phone{order:4}}
+
+/* WhatsApp Order Section */
+.whatsapp-section {
+    background: #f8f1e5;
+    padding: 50px 20px;
+    text-align: center;
+    margin: 40px auto;
+    border-radius: 12px;
+    max-width: 1100px;
+}
+
+.whatsapp-content h2 {
+    color: #24552c;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.whatsapp-content p {
+    color: #555;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+    animation: whatsappBlink 1.2s infinite;
+}
+
+@keyframes whatsappBlink {
+    0%, 100% {
+        opacity: 1;
+        box-shadow: 0 0 8px #25D366;
+    }
+
+    50% {
+        opacity: 0.65;
+        box-shadow: 0 0 20px #25D366;
+    }
+}
+
+.whatsapp-btn:hover {
+    background: #128C7E;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .whatsapp-section {
+        padding: 35px 15px;
+        margin: 25px 12px;
+    }
+
+    .whatsapp-content h2 {
+        font-size: 23px;
+    }
+
+    .whatsapp-btn {
+        padding: 13px 20px;
+        font-size: 14px;
+    }
+}
+/* Intro Sugarcane Image */
+.intro-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: inherit;
+}
+/* Hero Text Animations */
+
+.hero-content .eyebrow {
+    animation: fadeDown 1s ease both;
+}
+
+.hero-content h1 {
+    animation: fadeUp 1.2s ease both;
+}
+
+.hero-content .hero-copy {
+    animation: fadeUp 1.5s ease both;
+}
+
+.hero-actions {
+    animation: fadeUp 1.8s ease both;
+}
+
+/* Fade Down */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Fade Up */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Order Button Glow */
+.hero-actions .btn-primary {
+    animation: orderGlow 2s infinite;
+}
+
+@keyframes orderGlow {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(37, 211, 102, 0.2);
+    }
+    50% {
+        box-shadow: 0 0 18px rgba(37, 211, 102, 0.7);
+    }
+}
+
+/* More About Link */
+.hero-actions .text-link {
+    transition: transform 0.3s ease;
+}
+
+.hero-actions .text-link:hover {
+    transform: translateX(6px);
+}
+.brand strong,
+.brand small {
+    display: inline-block;
+    animation: logoSlideUp 0.8s ease both;
+}
+
+@keyframes logoSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
