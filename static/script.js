@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", function () {
         whatsappButton.addEventListener("click", function (event) {
             event.preventDefault();
 
-            const phoneNumber = "918903578907";
+            const phoneNumber = "918903293283";
             const message = "வணக்கம்! நாச்சி கரும்புக் கடையில் கரும்பு ஆர்டர் செய்ய வேண்டும்.";
 
             const whatsappURL = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(message)}`;
