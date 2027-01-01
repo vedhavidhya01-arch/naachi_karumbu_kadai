@@ -104,6 +104,21 @@
     display: block;
     border-radius: inherit;
 }
+
+/* Keep rk.png free of the green decorative overlay */
+.intro-art {
+    background: transparent !important;
+    overflow: hidden;
+}
+.intro-art:before,
+.intro-art:after {
+    content: none !important;
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+}
 /* Hero Text Animations */
 
 .hero-content .eyebrow {
