@@ -122,7 +122,7 @@
 /* Keep rk.png free of the green decorative overlay */
 .intro-art {
     background: transparent !important;
-    overflow: visible;
+    overflow: hidden;
     height: auto;
     aspect-ratio: 16 / 9;
 }
@@ -136,50 +136,6 @@
     background: transparent !important;
 }
 
-.sugarcane-decoration {
-    position: absolute;
-    z-index: 4;
-    width: 62px;
-    height: 62px;
-    border: 3px solid #e4c58a;
-    border-radius: 50%;
-    background: url("../images/intro-sugarcane.png") center/cover no-repeat;
-    box-shadow: 0 8px 18px rgba(41, 75, 50, 0.24), 0 0 14px rgba(212, 173, 105, 0.48);
-    pointer-events: none;
-    animation: caneDecorationFloat 4s ease-in-out infinite;
-}
-
-.cane-top-left {
-    top: -20px;
-    left: -22px;
-}
-
-.cane-top-right {
-    top: 18%;
-    right: -28px;
-    animation-delay: -1s;
-}
-
-.cane-bottom-left {
-    bottom: -24px;
-    left: 8%;
-    animation-delay: -2s;
-}
-
-.cane-bottom-right {
-    right: 5%;
-    bottom: -20px;
-    animation-delay: -3s;
-}
-
-@keyframes caneDecorationFloat {
-    0%, 100% {
-        transform: translateY(0) rotate(-2deg);
-    }
-    50% {
-        transform: translateY(-8px) rotate(2deg);
-    }
-}
 /* Hero Text Animations */
 
 .hero-content .eyebrow {
@@ -267,9 +223,6 @@
         transform: none;
     }
 
-    .sugarcane-decoration {
-        animation: none;
-    }
 }
 
 /* Complete mobile layout */
@@ -369,29 +322,6 @@
         aspect-ratio: 16 / 9;
     }
 
-    .sugarcane-decoration {
-        width: 42px;
-        height: 42px;
-        border-width: 2px;
-    }
-
-    .cane-top-left {
-        top: -12px;
-        left: -12px;
-    }
-
-    .cane-top-right {
-        right: -10px;
-    }
-
-    .cane-bottom-left {
-        bottom: -14px;
-    }
-
-    .cane-bottom-right {
-        right: 3%;
-        bottom: -12px;
-    }
 
     .intro-image {
         width: 100%;
