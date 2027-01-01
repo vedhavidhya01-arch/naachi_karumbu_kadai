@@ -222,11 +222,103 @@
         animation: none;
         transform: none;
     }
+}
 
+/* Animated sugarcane stick icons */
+.hero,
+.intro,
+.product-section,
+.order-section,
+.instagram-section,
+.whatsapp-section,
+footer {
+    position: relative;
+}
+
+.cane-animation {
+    position: absolute;
+    z-index: 0;
+    width: 13px;
+    height: 58px;
+    border-radius: 8px 8px 4px 4px;
+    background: repeating-linear-gradient(
+        to bottom,
+        #83a94c 0 9px,
+        #b9c96f 9px 12px,
+        #6f8f3f 12px 15px
+    );
+    box-shadow: 0 5px 14px rgba(212, 173, 105, 0.32);
+    opacity: 0.34;
+    pointer-events: none;
+    transform-origin: center bottom;
+    animation: caneIconFloat 4.8s ease-in-out infinite;
+}
+
+.cane-animation::before,
+.cane-animation::after {
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 12px;
+    border-radius: 100% 0 100% 0;
+    background: #719b45;
+}
+
+.cane-animation::before {
+    top: 14px;
+    left: -25px;
+    transform: rotate(18deg);
+}
+
+.cane-animation::after {
+    top: 26px;
+    right: -25px;
+    transform: scaleX(-1) rotate(18deg);
+}
+
+.cane-a { top: 30px; left: 22px; }
+.cane-b { right: 24px; bottom: 48px; animation-delay: -1.2s; }
+.cane-c { top: 20px; right: 16px; animation-delay: -2.4s; }
+.cane-d { top: 24px; right: 18px; animation-delay: -3.6s; }
+.cane-e { bottom: 24px; left: 18px; animation-delay: -.8s; }
+.cane-f { top: 20px; right: 18px; animation-delay: -1.8s; }
+.cane-g { right: 18px; bottom: 18px; animation-delay: -2.8s; }
+.cane-h { right: 24px; bottom: 16px; animation-delay: -3.8s; }
+
+@keyframes caneIconFloat {
+    0%, 100% {
+        transform: translateY(7px) rotate(-4deg);
+        opacity: 0.28;
+    }
+    50% {
+        transform: translateY(-8px) rotate(4deg);
+        opacity: 0.48;
+        box-shadow: 0 9px 18px rgba(230, 199, 141, 0.48);
+    }
 }
 
 /* Complete mobile layout */
 @media (max-width: 760px) {
+    .cane-animation {
+        width: 9px;
+        height: 42px;
+        opacity: 0.26;
+    }
+
+    .cane-animation::before,
+    .cane-animation::after {
+        width: 20px;
+        height: 9px;
+    }
+
+    .cane-animation::before {
+        left: -17px;
+    }
+
+    .cane-animation::after {
+        right: -17px;
+    }
+
     html,
     body {
         width: 100%;
@@ -416,5 +508,71 @@
     footer .footer-instagram,
     footer .copyright {
         text-align: center;
+    }
+}
+
+/* Screenshot-style floating contact buttons */
+.floating-actions {
+    position: fixed;
+    right: 18px;
+    bottom: 22px;
+    z-index: 30;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+}
+
+.floating-action {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    border: 2px solid rgba(255, 255, 255, 0.82);
+    border-radius: 50%;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 8px 22px rgba(21, 52, 31, 0.28);
+    animation: floatingActionPulse 2.4s ease-in-out infinite;
+}
+
+.floating-phone {
+    background: #4a90d9;
+}
+
+.floating-instagram {
+    background: linear-gradient(135deg, #7847b8, #df426c, #f2a33a);
+}
+
+.floating-whatsapp {
+    background: #25d366;
+    font-family: "DM Sans", sans-serif;
+}
+
+.floating-action:hover {
+    transform: scale(1.08);
+}
+
+@keyframes floatingActionPulse {
+    0%, 100% {
+        box-shadow: 0 8px 22px rgba(21, 52, 31, 0.28);
+    }
+    50% {
+        box-shadow: 0 10px 26px rgba(212, 173, 105, 0.72);
+    }
+}
+
+@media (max-width: 760px) {
+    .floating-actions {
+        right: 10px;
+        bottom: 14px;
+        gap: 8px;
+    }
+
+    .floating-action {
+        width: 46px;
+        height: 46px;
+        font-size: 21px;
     }
 }
