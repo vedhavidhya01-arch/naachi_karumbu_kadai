@@ -255,6 +255,18 @@ footer {
     animation: fieldImageFloat 6s ease-in-out infinite;
 }
 
+.logo-cane {
+    background-image: url("../images/sugarcane-cane.jpeg");
+}
+
+.logo-pongal {
+    background-image: url("../images/pongal-cane.jpeg");
+}
+
+.logo-field {
+    background-image: url("../images/sugarcane-field.jpeg");
+}
+
 .field-a { top: 28px; left: 18px; }
 .field-b { right: 24px; bottom: 48px; animation-delay: -1.2s; }
 .field-c { top: 20px; right: 16px; animation-delay: -2.4s; }

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{% static 'css/style.css' %}?v=202701012223">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}?v=202701012226">
 </head>
 <body>
   <header class="site-header">
@@ -26,8 +26,8 @@
 
   <main>
     <section class="hero" id="home">
-      <span class="field-decoration field-a" aria-hidden="true"></span>
-      <span class="field-decoration field-b" aria-hidden="true"></span>
+      <span class="field-decoration logo-cane field-a" aria-hidden="true"></span>
+      <span class="field-decoration logo-pongal field-b" aria-hidden="true"></span>
       <div class="hero-shade"></div>
       <div class="hero-content">
         <p class="eyebrow"><span></span> பசுமையின் இனிமை · நம்பிக்கையின் தரம்</p>
@@ -40,7 +40,7 @@
     </section>
 
     <section class="intro section-wrap" id="about">
-      <span class="field-decoration field-c" aria-hidden="true"></span>
+      <span class="field-decoration logo-field field-c" aria-hidden="true"></span>
       <div class="intro-art">
     <img src="{% static 'images/rk.png' %}"
          alt="Fresh sugarcane"
@@ -55,7 +55,7 @@
     </section>
 
     <section class="product-section" id="products">
-      <span class="field-decoration field-d" aria-hidden="true"></span>
+      <span class="field-decoration logo-cane field-d" aria-hidden="true"></span>
       <div class="section-wrap">
         <div class="section-heading"><div><p class="eyebrow dark">எங்கள் தயாரிப்பு</p><h2>இனிக்கும் <em>கரும்புகள்</em></h2></div><p>உங்களுக்குத் தேவையான எண்ணிக்கையைத் தேர்வு செய்து ஆர்டர் செய்யுங்கள்.</p></div>
         <article class="product-card">
@@ -66,7 +66,7 @@
     </section>
 
     <section class="order-section" id="order">
-      <span class="field-decoration field-e" aria-hidden="true"></span>
+      <span class="field-decoration logo-pongal field-e" aria-hidden="true"></span>
       <div class="section-wrap order-grid">
         <div class="order-copy"><p class="eyebrow">உங்கள் ஆர்டர்</p><h2>உங்கள் தேவையைச்<br><em>சொல்லுங்கள்.</em></h2><p>எத்தனை கரும்புகள் வேண்டும் என்று குறிப்பிடுங்கள். உங்கள் விவரங்களைப் பெற்று ஆர்டரை உறுதி செய்ய தொடர்பு கொள்கிறோம்.</p><div class="order-promise">🌱 &nbsp; உங்களுக்குத் தேவையான எண்ணிக்கையில்</div></div>
         <form class="order-form" id="orderForm">
@@ -85,7 +85,7 @@
       </div>
     </section>
     <section class="instagram-section" id="instagram">
-      <span class="field-decoration field-f" aria-hidden="true"></span>
+      <span class="field-decoration logo-field field-f" aria-hidden="true"></span>
       <div class="instagram-inner">
         <div class="instagram-icon" aria-hidden="true">◎</div>
         <div class="instagram-copy">
@@ -96,7 +96,7 @@
         <a class="instagram-button" href="https://www.instagram.com/naachi_shopping/" target="_blank" rel="noopener noreferrer">Visit Instagram <span>↗</span></a>
       </div>
       <section class="whatsapp-section">
-    <span class="field-decoration field-g" aria-hidden="true"></span>
+    <span class="field-decoration logo-cane field-g" aria-hidden="true"></span>
     <div class="whatsapp-content">
         <h2>Order on WhatsApp</h2>
         <p>
@@ -119,7 +119,14 @@
     <a class="floating-action floating-instagram" href="https://www.instagram.com/naachi_shopping/" target="_blank" rel="noopener noreferrer" aria-label="Visit Instagram">◎</a>
     <a class="floating-action floating-whatsapp" href="https://wa.me/918903293283" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">W</a>
   </div>
-  <footer><span class="field-decoration field-h" aria-hidden="true"></span><a class="brand footer-brand" href="#home"><img class="brand-logo" src="{% static 'images/naachi-groups-logo.jpg' %}" alt="Naachi Groups logo"><span><strong>நாச்சி</strong><small>கரும்புக் கடை</small></span></a><p>இயற்கையின் இனிமை உங்கள் இல்லத்தில்.</p><a class="footer-phone" href="tel:8903293283">Call: 8903293283</a><a class="footer-instagram" href="https://www.instagram.com/naachi_shopping/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><span class="copyright">© 2026 Naachi Karumbu Kadai</span></footer>
+  <footer>
+    <span class="field-decoration logo-pongal field-h" aria-hidden="true"></span>
+    <a class="brand footer-brand" href="#home"><img class="brand-logo" src="{% static 'images/naachi-groups-logo.jpg' %}" alt="Naachi Groups logo"><span><strong>நாச்சி</strong><small>கரும்புக் கடை</small></span></a>
+    <p>இயற்கையின் இனிமை உங்கள் இல்லத்தில்.</p>
+    <a class="footer-phone" href="tel:8903293283">Call: 8903293283</a>
+    <a class="footer-instagram" href="https://www.instagram.com/naachi_shopping/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+    <span class="copyright">© 2026 Naachi Karumbu Kadai</span>
+  </footer>
   <script src="{% static 'js/script.js' %}"></script>
 </body>
 </html>
