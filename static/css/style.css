@@ -244,27 +244,27 @@ footer {
     position: absolute;
     z-index: 0;
     width: 112px;
-    height: 74px;
-    border: 2px solid rgba(212, 173, 105, 0.58);
-    border-radius: 16px;
-    background: url("../images/sugarcane-field.jpeg") center/cover no-repeat;
-    box-shadow: 0 8px 18px rgba(41, 75, 50, 0.18);
-    opacity: 0.22;
+    height: 112px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    filter: drop-shadow(0 8px 12px rgba(212, 173, 105, 0.28));
+    opacity: 0.42;
     pointer-events: none;
     transform-origin: center bottom;
     animation: fieldImageFloat 6s ease-in-out infinite;
 }
 
 .logo-cane {
-    background-image: url("../images/sugarcane-cane.jpeg");
+    background-image: url("../images/sugarcane-cane.png");
 }
 
 .logo-pongal {
-    background-image: url("../images/pongal-cane.jpeg");
+    background-image: url("../images/pongal-cane.png");
 }
 
 .logo-field {
-    background-image: url("../images/sugarcane-field.jpeg");
+    background-image: url("../images/sugarcane-field.png");
 }
 
 .field-a { top: 28px; left: 18px; }
@@ -292,8 +292,8 @@ footer {
 @media (max-width: 760px) {
     .field-decoration {
         width: 72px;
-        height: 48px;
-        opacity: 0.16;
+        height: 72px;
+        opacity: 0.34;
     }
 
     html,
